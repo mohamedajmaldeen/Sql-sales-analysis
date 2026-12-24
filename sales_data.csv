@@ -1,0 +1,61 @@
+order_id,order_date,customer_name,region,product_id,product_name,category,quantity,unit_price,discount_rate,net_unit_price,sales_amount
+ORD0001,2025-11-24,Customer D,South,P002,Mouse,Electronics,1,18,0,18,18
+ORD0002,2025-03-13,Customer G,North,P002,Mouse,Electronics,5,18,0,18,90
+ORD0003,2025-01-16,Customer A,South,P002,Mouse,Electronics,2,18,0,18,36
+ORD0004,2025-11-29,Customer E,North,P007,Pen Set,Stationery,2,5,0.05,4.75,9.5
+ORD0005,2025-03-23,Customer C,South,P007,Pen Set,Stationery,3,5,0,5,15
+ORD0006,2025-06-22,Customer B,East,P002,Mouse,Electronics,1,18,0.05,17.1,17.1
+ORD0007,2025-06-26,Customer B,West,P005,Desk,Furniture,1,210,0.05,199.5,199.5
+ORD0008,2025-02-10,Customer D,North,P005,Desk,Furniture,5,210,0,210,1050
+ORD0009,2025-01-24,Customer D,North,P004,Office Chair,Furniture,3,120,0,120,360
+ORD0010,2025-07-14,Customer C,East,P005,Desk,Furniture,4,210,0,210,840
+ORD0011,2025-07-01,Customer C,South,P004,Office Chair,Furniture,3,120,0,120,360
+ORD0012,2025-03-25,Customer D,East,P008,Monitor,Electronics,4,180,0,180,720
+ORD0013,2025-01-29,Customer G,East,P004,Office Chair,Furniture,1,120,0,120,120
+ORD0014,2025-02-03,Customer D,West,P004,Office Chair,Furniture,5,120,0,120,600
+ORD0015,2025-07-22,Customer C,South,P008,Monitor,Electronics,2,180,0,180,360
+ORD0016,2025-10-15,Customer G,East,P005,Desk,Furniture,5,210,0.05,199.5,997.5
+ORD0017,2025-04-23,Customer B,North,P003,Keyboard,Electronics,5,35,0.05,33.25,166.25
+ORD0018,2025-02-26,Customer B,West,P003,Keyboard,Electronics,2,35,0.05,33.25,66.5
+ORD0019,2025-07-15,Customer A,North,P008,Monitor,Electronics,5,180,0,180,900
+ORD0020,2025-12-16,Customer E,West,P005,Desk,Furniture,3,210,0,210,630
+ORD0021,2025-03-22,Customer C,North,P008,Monitor,Electronics,1,180,0,180,180
+ORD0022,2025-11-17,Customer D,South,P005,Desk,Furniture,5,210,0.1,189.0,945.0
+ORD0023,2025-07-11,Customer A,East,P003,Keyboard,Electronics,5,35,0.1,31.5,157.5
+ORD0024,2025-09-08,Customer E,South,P001,Laptop,Electronics,1,650,0,650,650
+ORD0025,2025-01-30,Customer B,West,P004,Office Chair,Furniture,5,120,0,120,600
+ORD0026,2025-02-05,Customer C,East,P003,Keyboard,Electronics,2,35,0.05,33.25,66.5
+ORD0027,2025-09-28,Customer D,East,P007,Pen Set,Stationery,2,5,0.1,4.5,9.0
+ORD0028,2025-07-24,Customer H,North,P006,Notebook Pack,Stationery,4,8,0.1,7.2,28.8
+ORD0029,2025-05-07,Customer A,South,P004,Office Chair,Furniture,1,120,0,120,120
+ORD0030,2025-10-29,Customer A,South,P004,Office Chair,Furniture,1,120,0,120,120
+ORD0031,2025-02-04,Customer D,East,P001,Laptop,Electronics,3,650,0,650,1950
+ORD0032,2025-12-09,Customer C,West,P008,Monitor,Electronics,2,180,0.1,162.0,324.0
+ORD0033,2025-05-05,Customer B,North,P008,Monitor,Electronics,4,180,0,180,720
+ORD0034,2025-12-04,Customer G,West,P007,Pen Set,Stationery,3,5,0.05,4.75,14.25
+ORD0035,2025-01-28,Customer F,North,P002,Mouse,Electronics,1,18,0.05,17.1,17.1
+ORD0036,2025-05-08,Customer H,South,P004,Office Chair,Furniture,2,120,0.1,108.0,216.0
+ORD0037,2025-08-05,Customer D,North,P003,Keyboard,Electronics,3,35,0.05,33.25,99.75
+ORD0038,2025-08-15,Customer A,North,P002,Mouse,Electronics,1,18,0.1,16.2,16.2
+ORD0039,2025-05-02,Customer H,South,P003,Keyboard,Electronics,4,35,0.05,33.25,133.0
+ORD0040,2025-07-25,Customer A,West,P001,Laptop,Electronics,2,650,0.05,617.5,1235.0
+ORD0041,2025-05-16,Customer H,South,P008,Monitor,Electronics,3,180,0.05,171.0,513.0
+ORD0042,2025-04-08,Customer A,East,P005,Desk,Furniture,2,210,0,210,420
+ORD0043,2025-01-30,Customer C,North,P001,Laptop,Electronics,5,650,0.05,617.5,3087.5
+ORD0044,2025-09-18,Customer B,South,P002,Mouse,Electronics,2,18,0,18,36
+ORD0045,2025-07-26,Customer A,North,P002,Mouse,Electronics,5,18,0,18,90
+ORD0046,2025-08-03,Customer F,South,P006,Notebook Pack,Stationery,3,8,0,8,24
+ORD0047,2025-05-16,Customer H,East,P007,Pen Set,Stationery,2,5,0,5,10
+ORD0048,2025-02-07,Customer B,North,P001,Laptop,Electronics,4,650,0.1,585.0,2340.0
+ORD0049,2025-10-03,Customer C,East,P004,Office Chair,Furniture,5,120,0,120,600
+ORD0050,2025-02-05,Customer C,West,P004,Office Chair,Furniture,3,120,0,120,360
+ORD0051,2025-10-06,Customer A,East,P005,Desk,Furniture,5,210,0.1,189.0,945.0
+ORD0052,2025-12-06,Customer B,North,P002,Mouse,Electronics,2,18,0,18,36
+ORD0053,2025-10-11,Customer D,East,P003,Keyboard,Electronics,3,35,0,35,105
+ORD0054,2025-04-15,Customer E,North,P005,Desk,Furniture,5,210,0.05,199.5,997.5
+ORD0055,2025-02-17,Customer A,East,P007,Pen Set,Stationery,3,5,0,5,15
+ORD0056,2025-03-08,Customer G,North,P005,Desk,Furniture,2,210,0.05,199.5,399.0
+ORD0057,2025-02-27,Customer A,East,P002,Mouse,Electronics,2,18,0.1,16.2,32.4
+ORD0058,2025-10-26,Customer A,East,P003,Keyboard,Electronics,4,35,0,35,140
+ORD0059,2025-07-06,Customer D,North,P001,Laptop,Electronics,3,650,0,650,1950
+ORD0060,2025-07-01,Customer D,South,P007,Pen Set,Stationery,5,5,0,5,25
