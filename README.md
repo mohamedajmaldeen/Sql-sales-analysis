@@ -1,47 +1,25 @@
-# Beginner SQL Sales Analysis Project
+# SQL Sales Data Analysis
 
-## Project Overview
-This beginner-friendly portfolio project uses SQL to explore a sample sales dataset and answer business questions about sales performance, products, regions, customers, monthly trends, and discounts.
-
-## Tools
-- MySQL 8+ (SQL script uses MySQL syntax)
-- CSV dataset
-- GitHub for portfolio sharing
+Portfolio project using MySQL to explore 60 fictional sales orders from 2025.
 
 ## Files
-- `data/sales_data.csv` — sample sales records for practice
-- `sql/sales_analysis_queries.sql` — table setup and analysis queries
-- `project_summary.md` — project goals, workflow, and questions
+- sales_data.csv: practice data
+- sales_analysis_queries.sql: table setup and analysis queries
+- project_summary.md: goals and workflow
 
-## Dataset
-The dataset contains 60 sample order rows across 2025. It includes order date, customer, region, product, category, quantity, unit price, discount, net unit price, and sales amount.
-
-**Note:** This is fictional practice data created for learning and portfolio demonstration, not real company data.
-
-## How to Run
-1. Install or open a MySQL 8+ environment.
-2. Run the `CREATE DATABASE`, `USE`, and `CREATE TABLE` commands at the top of `sql/sales_analysis_queries.sql`.
-3. Import `data/sales_data.csv` into the `sales` table. Map the CSV columns to the matching table columns and skip the header row.
-4. Run the queries in the SQL file one at a time.
-5. Save screenshots of query results if you want to add visuals to your GitHub README.
-
-## Business Questions
-- What are total sales and units sold?
-- Which region generates the most sales?
-- Which product category performs best?
-- Which products are the top sellers?
-- How do sales change month by month?
+## Business questions
+- Which regions, categories and products sell the most?
 - Which customers contribute the most sales?
-- How do discount levels relate to sales?
-- Are there missing or invalid values in the dataset?
+- How do sales change by month and discount level?
 
-## Skills Demonstrated
-- SELECT, WHERE, ORDER BY
-- Aggregate functions: COUNT, SUM
-- GROUP BY
-- Date formatting and monthly grouping
-- Data quality checks
-- Business-focused analysis
+## Key findings
+- Total sales: 27,282.85 from 182 units
+- Top region: North (12,537.60)
+- Top category: Electronics (16,252.80)
+- Top product by sales: Laptop (11,212.50)
+- Top customer: Customer D (7,831.75)
+- Highest sales month: February 2025 (6,480.40)
+- No missing values or calculation mismatches found
 
-## Project Status
-SQL script and practice dataset are included. Query results and screenshots can be added after running the project in a SQL environment.
+## Skills
+SELECT, WHERE, GROUP BY, ORDER BY, aggregate functions, data quality checks
